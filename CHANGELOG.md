@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.22.9](https://github.com/genkit-ai/aws-bedrock-go-plugin/compare/v1.22.8...v1.22.9) (2026-12-07)
+
+### ⚙️ Continuous Integration
+
+* **deps:** bump actions/setup-node from 7.1.0 to 7.2.0 ([#266](https://github.com/genkit-ai/aws-bedrock-go-plugin/issues/266)) ([ef131ae](https://github.com/genkit-ai/aws-bedrock-go-plugin/commit/ef131aee8d71709a575738b14b33321d3e630200))
+
 ## [1.22.8](https://github.com/genkit-ai/aws-bedrock-go-plugin/compare/v1.22.7...v1.22.8) (2026-11-23)
 
 ### ⚙️ Continuous Integration
