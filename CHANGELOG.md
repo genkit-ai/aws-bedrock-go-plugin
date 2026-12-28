@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.22.11](https://github.com/genkit-ai/aws-bedrock-go-plugin/compare/v1.22.10...v1.22.11) (2026-12-28)
+
+### ⚙️ Continuous Integration
+
+* **deps:** bump golangci/golangci-lint-action from 9.3.0 to 10.0.0 ([#283](https://github.com/genkit-ai/aws-bedrock-go-plugin/issues/283)) ([a561ff5](https://github.com/genkit-ai/aws-bedrock-go-plugin/commit/a561ff5c78bba5edc3b9f1c497b07fba6909569c))
+
 ## [1.22.10](https://github.com/genkit-ai/aws-bedrock-go-plugin/compare/v1.22.9...v1.22.10) (2026-12-07)
 
 ### ⚙️ Continuous Integration
